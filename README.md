@@ -1,4 +1,4 @@
-<h1 align="center">I write the part users never see.</h1> 
+<h1 align="center">I build the systems behind the interface.</h1>
 
 ## What I'm working on
 
