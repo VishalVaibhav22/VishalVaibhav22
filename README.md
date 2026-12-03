@@ -1,12 +1,17 @@
+
 <h1 align="center">Vishal Vaibhav</h1>
+
+<p align="center">
+  Engineering student interested in solving practical problems through technology, analytical thinking, and continuous learning.
+</p>
 
 ## What I'm working on
 
-🔭  Building backend systems, real-time apps, and a few AI projects
+🔭 Building practical applications and exploring ideas that solve real-world problems.
 
-🌱  Learning system design, distributed systems, and AI
+🌱 Strengthening my skills in programming, analytical thinking, and emerging technologies.
 
-👋  Always up for backend projects, open source, or an idea that sounds fun.
+👋 Always open to new opportunities, interesting challenges, and collaborations.
 
 ## Things I've built
 
@@ -14,7 +19,7 @@
 <tr>
 <td width="50%" valign="top" align="center">
 <b><a href="https://github.com/VishalVaibhav22/payment-gateway">Payment Gateway Simulation</a></b>
-<p>Payment processing backend with idempotency, concurrency control, double-entry ledger, and async webhooks.</p>
+<p>A payment processing application focused on reliable transactions, accurate financial records, and smooth payment handling.</p>
 
 <img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -25,7 +30,7 @@
 
 <td width="50%" valign="top" align="center">
 <b><a href="https://github.com/VishalVaibhav22/realtime-order-tracking-platform">Real-Time Order Tracking</a></b>
-<p>Real-time delivery tracking with Redis Pub/Sub, WebSockets, and multi-instance backend support.</p>
+<p>A delivery tracking application that helps users follow orders through live location updates and real-time information.</p>
 
 <img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -38,7 +43,7 @@
 <tr>
 <td width="50%" valign="top" align="center">
 <b><a href="https://github.com/VishalVaibhav22/ai-document-intelligence">AI Document Intelligence</a></b>
-<p>Multi-tenant document Q&amp;A using hybrid search and RAG, with streamed answers and citations.</p>
+<p>An AI-powered document assistant that helps users explore documents, find relevant information, and get answers with supporting references.</p>
 
 <img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -49,7 +54,7 @@
 
 <td width="50%" valign="top" align="center">
 <b><a href="https://github.com/VishalVaibhav22/dwello-hostel-complaint-system">Dwello Hostel Complaints</a></b>
-<p>Hostel complaint management with AI-based complaint categorization and priority prediction.</p>
+<p>A hostel complaint management application that organizes requests and uses AI to assist with complaint categorization and priority suggestions.</p>
 
 <img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/MongoDB-21262D?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -60,7 +65,7 @@
 </tr>
 </table>
 
-## Tech Stack
+## Skills & Technologies
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++" />
