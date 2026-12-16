@@ -1,4 +1,3 @@
-
 <h1 align="center">Vishal Vaibhav</h1>
 
 <p align="center">
@@ -29,14 +28,14 @@
 </td>
 
 <td width="50%" valign="top" align="center">
-<b><a href="https://github.com/VishalVaibhav22/realtime-order-tracking-platform">Real-Time Order Tracking</a></b>
-<p>A delivery tracking application that helps users follow orders through live location updates and real-time information.</p>
+<b><a href="https://github.com/VishalVaibhav22/wavedebug-vcd-analyzer">WaveDebug VCD Analyzer</a></b>
+<p>A command-line tool and Qt waveform viewer for Verilog VCD files, with indexed queries for signal values, changes, and time ranges.</p>
 
-<img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Redis-21262D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/Socket.IO-21262D?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
-<img src="https://img.shields.io/badge/React-21262D?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/C++17-21262D?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17" />
+<img src="https://img.shields.io/badge/CMake-21262D?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
+<img src="https://img.shields.io/badge/Qt-21262D?style=flat-square&logo=qt&logoColor=white" alt="Qt" />
+<img src="https://img.shields.io/badge/GoogleTest-21262D?style=flat-square" alt="GoogleTest" />
+<img src="https://img.shields.io/badge/Verilog-21262D?style=flat-square" alt="Verilog" />
 </td>
 </tr>
 
@@ -53,14 +52,14 @@
 </td>
 
 <td width="50%" valign="top" align="center">
-<b><a href="https://github.com/VishalVaibhav22/dwello-hostel-complaint-system">Dwello Hostel Complaints</a></b>
-<p>A hostel complaint management application that organizes requests and uses AI to assist with complaint categorization and priority suggestions.</p>
+<b><a href="https://github.com/VishalVaibhav22/heart-disease-prediction">Heart Disease Prediction</a></b>
+<p>A machine-learning project comparing classic classifiers and Bayesian Networks for heart-disease prediction, with an interactive Power BI dashboard.</p>
 
-<img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/MongoDB-21262D?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/React-21262D?style=flat-square&logo=react&logoColor=white" alt="React" />
 <img src="https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Gemini-21262D?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/scikit--learn-21262D?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/pandas-21262D?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/pgmpy-21262D?style=flat-square" alt="pgmpy" />
+<img src="https://img.shields.io/badge/Power%20BI-21262D?style=flat-square" alt="Power BI" />
 </td>
 </tr>
 </table>
@@ -86,7 +85,7 @@
   &nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="42" height="42" alt="AWS" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="42" height="42" alt="AWS" />
 </p>
 
 ## GitHub Stats
